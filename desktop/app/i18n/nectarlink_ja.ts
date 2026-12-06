@@ -131,7 +131,7 @@
     <message>
         <location filename="../qml/components/AgentConfirmSheet.qml" line="72"/>
         <source>%1 wants to: %2</source>
-        <translation>%1 が次を求めています: %2</translation>
+        <translation>%1 が次の操作を求めています: %2</translation>
     </message>
     <message>
         <location filename="../qml/components/AgentConfirmSheet.qml" line="79"/>
@@ -141,7 +141,7 @@
     <message>
         <location filename="../qml/components/AgentConfirmSheet.qml" line="122"/>
         <source>This request came from an AI agent, not from you. Only allow it if you asked for it.</source>
-        <translation>このリクエストはあなたではなく AI エージェントから来ています。自分で頼んだ場合だけ許可してください。</translation>
+        <translation>このリクエストはご自身ではなく AI エージェントからのものです。自分で頼んだ場合だけ許可してください。</translation>
     </message>
     <message>
         <location filename="../qml/components/AgentConfirmSheet.qml" line="130"/>
@@ -338,7 +338,7 @@
     <message>
         <location filename="../qml/components/AgentsSection.qml" line="89"/>
         <source>waiting for you</source>
-        <translation>あなたの確認待ち</translation>
+        <translation>確認待ち</translation>
     </message>
     <message>
         <location filename="../qml/components/AgentsSection.qml" line="90"/>
@@ -374,12 +374,12 @@
     <message>
         <location filename="../qml/components/AgentsSection.qml" line="107"/>
         <source>On. Agents only get the permissions you give each one, and sensitive actions always ask you first.</source>
-        <translation>オン。エージェントにはそれぞれに与えた権限だけがあり、重要な操作は必ず先にあなたに確認します。</translation>
+        <translation>オン。各エージェントには与えた権限のみがあり、重要な操作は必ず先に確認を求めます。</translation>
     </message>
     <message>
         <location filename="../qml/components/AgentsSection.qml" line="108"/>
         <source>AI assistants on this PC can read and act through NectarLink, with your approval.</source>
-        <translation>この PC の AI アシスタントが、あなたの承認のもと NectarLink を通じて読み取りや操作を行えます。</translation>
+        <translation>この PC の AI アシスタントが、承認のもと NectarLink を通じて読み取りや操作を行えます。</translation>
     </message>
     <message>
         <location filename="../qml/components/AgentsSection.qml" line="196"/>
@@ -1466,7 +1466,7 @@
     <message>
         <location filename="../qml/components/CallAudioTestCard.qml" line="219"/>
         <source>Your microphone</source>
-        <translation>あなたのマイク</translation>
+        <translation>自分のマイク</translation>
     </message>
     <message>
         <location filename="../qml/components/CallAudioTestCard.qml" line="226"/>
@@ -3618,7 +3618,7 @@
     <message>
         <location filename="rust_strings.h" line="333"/>
         <source>Asks on the phone first</source>
-        <translation>先にスマホで確認します</translation>
+        <translation>先にスマートフォンで確認します</translation>
     </message>
     <message>
         <location filename="rust_strings.h" line="327"/>
@@ -4017,7 +4017,7 @@
     <message>
         <location filename="../qml/pages/DeckPage.qml" line="1186"/>
         <source>The phone asks before it does it. Apps with unsaved work can still stop it.</source>
-        <translation>実行する前にスマホで確認します。保存していない作業があるアプリが止めることもあります。</translation>
+        <translation>実行する前にスマートフォンで確認します。未保存の作業があるアプリが停止を中止することがあります。</translation>
     </message>
     <message>
         <location filename="../qml/pages/DeckPage.qml" line="211"/>
@@ -4850,7 +4850,7 @@
     <message>
         <location filename="rust_strings.h" line="441"/>
         <source>This PC reaches %1, but reconnecting to this PC is off on it. On the phone, open NectarLink and tap Reconnect for this PC.</source>
-        <translation>この PC から %1 には届いていますが、%1 側でこの PC への再接続がオフになっています。スマホで NectarLink を開き、この PC の「再接続」をタップしてください。</translation>
+        <translation>この PC から %1 には届いていますが、相手側でこの PC への再接続がオフになっています。スマートフォンで NectarLink を開き、この PC の「再接続」をタップしてください。</translation>
     </message>
     <message>
         <location filename="rust_strings.h" line="442"/>
@@ -5195,7 +5195,7 @@
     <message>
         <location filename="../qml/pages/FeaturesGuidePage.qml" line="104"/>
         <source>Power levels</source>
-        <translation>パワーレベル</translation>
+        <translation>機能レベル</translation>
     </message>
     <message>
         <location filename="../qml/pages/FeaturesGuidePage.qml" line="105"/>
@@ -5789,7 +5789,7 @@
     <message>
         <location filename="../qml/pages/FeaturesGuidePage.qml" line="382"/>
         <source>Slide-out top screen-edge shelf with your latest phone photo, clipboard items, and file drop zone.</source>
-        <translation>最新のスマートフォンの写真、クリップボードの内容、ファイルのドロップゾーンを備えた、スライド式の画面上部シェルフ。</translation>
+        <translation>最新のスマートフォンの写真、クリップボードの内容、ファイルのドロップゾーンを備えた、画面上端からスライド表示される Shelf。</translation>
     </message>
     <message>
         <location filename="../qml/pages/FeaturesGuidePage.qml" line="383"/>
@@ -8431,7 +8431,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <location filename="../qml/pages/HomePage.qml" line="2438"/>
         <location filename="../qml/pages/HomePage.qml" line="2452"/>
         <source>You · %1</source>
-        <translation>あなた · %1</translation>
+        <translation>自分 · %1</translation>
     </message>
     <message>
         <source>%1 notifications</source>
@@ -9751,7 +9751,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/MainWindow.qml" line="1245"/>
         <source>What&apos;s new</source>
-        <translation>新機能</translation>
+        <translation>更新内容</translation>
     </message>
     <message>
         <location filename="../qml/MainWindow.qml" line="1067"/>
@@ -12463,7 +12463,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/components/PermissionsSection.qml" line="98"/>
         <source>Power level</source>
-        <translation>パワーレベル</translation>
+        <translation>機能レベル</translation>
     </message>
     <message>
         <location filename="../qml/components/PermissionsSection.qml" line="107"/>
@@ -15291,7 +15291,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="rust_strings.h" line="857"/>
         <source>You</source>
-        <translation>あなた</translation>
+        <translation>自分</translation>
     </message>
     <message>
         <location filename="rust_strings.h" line="853"/>
@@ -15897,7 +15897,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="6428"/>
         <source>Only lines with…</source>
-        <translation>含む行のみ…</translation>
+        <translation>…を含む行のみ</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="6472"/>
@@ -17039,7 +17039,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="2449"/>
         <source>Gives the toolbar a strip of the window beside the phone&apos;s picture, so it never covers the app. The window grows to make room for it.</source>
-        <translation>ツールバーをスマホの画面の横にある専用の帯に置き、アプリに重ならないようにします。ウィンドウはその分だけ大きくなります。</translation>
+        <translation>ツールバーをスマートフォンの画面の横にある専用の帯に置き、アプリに重ならないようにします。ウィンドウはその分だけ大きくなります。</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="2415"/>
@@ -17326,7 +17326,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="1679"/>
         <source>Send your automations&apos; alerts to the phone. Other apps&apos; alerts are Linux only for now.</source>
-        <translation>オートメーションの通知をスマホに送ります。ほかのアプリの通知は今のところ Linux のみです。</translation>
+        <translation>オートメーションの通知をスマートフォンに送ります。ほかのアプリの通知は今のところ Linux のみです。</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="1636"/>
@@ -17670,7 +17670,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <location filename="../qml/pages/SettingsPage.qml" line="4830"/>
         <location filename="../qml/pages/SettingsPage.qml" line="4834"/>
         <source>Send an anonymous daily count</source>
-        <translation>匿名の1日1回のカウントを送信</translation>
+        <translation>匿名の日次カウントを送信</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="4832"/>
@@ -18076,7 +18076,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5430"/>
         <source>What&apos;s new</source>
-        <translation>新機能</translation>
+        <translation>更新内容</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5431"/>
@@ -18200,12 +18200,12 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5911"/>
         <source>Another folder on the phone</source>
-        <translation>スマートフォンの別のフォルダ</translation>
+        <translation>スマートフォンの別のフォルダー</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5923"/>
         <source>Another folder, like WhatsApp/Media</source>
-        <translation>別のフォルダ（例：WhatsApp/Media）</translation>
+        <translation>別のフォルダー（例：WhatsApp/Media）</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5928"/>
@@ -18215,7 +18215,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5935"/>
         <source>A folder of its own for each, in Pictures, Music, Videos or Documents</source>
-        <translation>それぞれ「ピクチャ」「ミュージック」「ビデオ」「ドキュメント」内に専用フォルダ</translation>
+        <translation>それぞれ「ピクチャ」「ミュージック」「ビデオ」「ドキュメント」内に専用フォルダー</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5945"/>
@@ -18226,12 +18226,12 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <location filename="../qml/pages/SettingsPage.qml" line="5952"/>
         <location filename="../qml/pages/SettingsPage.qml" line="5955"/>
         <source>Keep each folder&apos;s name</source>
-        <translation>各フォルダ名を保持</translation>
+        <translation>各フォルダー名を保持</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5953"/>
         <source>Each phone folder goes into a folder of its own name in the one you chose, instead of straight into it.</source>
-        <translation>スマートフォンの各フォルダは、選んだフォルダの直下ではなく、同じ名前のフォルダに入ります。</translation>
+        <translation>スマートフォンの各フォルダーは、選んだフォルダーの直下ではなく、同じ名前のフォルダーに入ります。</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5981"/>
@@ -18288,7 +18288,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="6020"/>
         <source>Add %1 folders</source>
-        <translation>%1 個のフォルダを追加</translation>
+        <translation>%1 個のフォルダーを追加</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="6021"/>
@@ -18414,7 +18414,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="4182"/>
         <source>Island edge</source>
-        <translation>Nectar Island の端</translation>
+        <translation>Nectar Island の表示端</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="4185"/>
@@ -18514,7 +18514,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5752"/>
         <source>Try Settings on one page?</source>
-        <translation>設定を 1 ページで試しますか?</translation>
+        <translation>設定を 1 ページで試しますか？</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5761"/>
@@ -18534,12 +18534,12 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5865"/>
         <source>Edit synced folder</source>
-        <translation>同期フォルダを編集</translation>
+        <translation>同期フォルダーを編集</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="5865"/>
         <source>Sync folders</source>
-        <translation>フォルダを同期</translation>
+        <translation>フォルダーを同期</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="6267"/>
@@ -18671,7 +18671,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="58"/>
         <source>Your devices</source>
-        <translation>あなたのデバイス</translation>
+        <translation>自分のデバイス</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="59"/>
@@ -18816,7 +18816,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="84"/>
         <source>Checks, channel and what&apos;s new</source>
-        <translation>確認、チャンネル、新機能</translation>
+        <translation>確認、チャンネル、更新内容</translation>
     </message>
     <message>
         <location filename="../qml/pages/SettingsPage.qml" line="85"/>
@@ -21509,7 +21509,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/pages/WalkthroughPage.qml" line="108"/>
         <source>No accounts and no cloud servers. Only an anonymous daily count, which you can turn off.</source>
-        <translation>アカウントもクラウドサーバーもありません。オフにできる匿名の1日1回のカウントだけです。</translation>
+        <translation>アカウントもクラウドサーバーもありません。オフにできる匿名の日次カウントだけです。</translation>
     </message>
     <message>
         <location filename="../qml/pages/WalkthroughPage.qml" line="109"/>
@@ -21864,7 +21864,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
         <location filename="../qml/components/WhatsNewPanel.qml" line="102"/>
         <location filename="../qml/components/WhatsNewPanel.qml" line="122"/>
         <source>What&apos;s new</source>
-        <translation>新機能</translation>
+        <translation>更新内容</translation>
     </message>
     <message>
         <location filename="../qml/components/WhatsNewPanel.qml" line="141"/>
@@ -21892,7 +21892,7 @@ Windows のあらゆるアプリからスマートフォンのカメラを起動
     <message>
         <location filename="../qml/components/YourReportsSheet.qml" line="28"/>
         <source>You</source>
-        <translation>あなた</translation>
+        <translation>自分</translation>
     </message>
     <message>
         <location filename="../qml/components/YourReportsSheet.qml" line="29"/>
